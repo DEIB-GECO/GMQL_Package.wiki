@@ -74,7 +74,7 @@ You will find in the package **bin/ folder** the following shell executables:
 	The datasets mentioned in the code (ann, and exp) should be added to the repository first using repositoryManager command. You can find a sample data in examples/data/ann and examples/data/exp	folders.
 
 
-# One click Start
+# One-click Start
 
 We provided a shell code that adds four datasets to GDMS repository and another shell script to run four scripts on those datasets. 
 
